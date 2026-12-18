@@ -1,2 +1,2 @@
 # Group-Project
-This is our first project on GitHub
+This is our first project on GitHub.
